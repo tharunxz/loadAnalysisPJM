@@ -19,7 +19,7 @@ Report: Can home batteries free grid capacity for data centers near O’hare_.pd
 - Homes: 2020 Census housing units within 2 km of Elmhurst
 
 ## Run it
-pip install pandas matplotlib osmnx geopandas folium jupyter
+`pip install pandas matplotlib osmnx geopandas folium jupyter`
 Run the notebooks in order. Python 3.14.
 
 ## Limits
