@@ -1,6 +1,6 @@
 # Home batteries and data center capacity near O'Hare
 
-Datacenter projects want to connect in the ComEd (PJM) territory faster than the grid can support it. We explore if discharging home batteries in the region during peak can create opportunities for adding large load(s). We use public data to estimate how much new datacenter load ComEd's Elmhurst substation can take during peak, and whether there is an opportunity for home batteries can help free up capacity. 
+Datacenter projects want to connect in the ComEd (PJM) territory faster than the grid can support it. We explore if discharging home batteries in the region during peak can create opportunities for adding large load(s). We use public data to estimate how much new datacenter load ComEd's Elmhurst substation can take during peak, and whether there is an opportunity for home batteries to help free up capacity. 
 
 Report: Can home batteries free grid capacity for data centers near O’hare_.pdf
 
